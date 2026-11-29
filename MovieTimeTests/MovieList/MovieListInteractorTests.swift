@@ -177,7 +177,7 @@ class MovieListInteractorTests: XCTestCase {
     }
 }
 
-extension HTTPError: Equatable {
+extension HTTPError: @retroactive Equatable {
     public static func == (lhs: HTTPError, rhs: HTTPError) -> Bool {
         switch (lhs, rhs) {
         case (.imageDownloadingError, .imageDownloadingError):
