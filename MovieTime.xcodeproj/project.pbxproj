@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		48AA00022B00000100AA0001 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48AA00012B00000100AA0001 /* SceneDelegate.swift */; };
 		483DD716248B9B4F006C4058 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 483DD715248B9B4F006C4058 /* AppDelegate.swift */; };
 		483DD71F248B9B50006C4058 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 483DD71E248B9B50006C4058 /* Assets.xcassets */; };
 		483DD722248B9B50006C4058 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 483DD720248B9B50006C4058 /* LaunchScreen.storyboard */; };
@@ -51,6 +52,7 @@
 
 /* Begin PBXFileReference section */
 		483DD712248B9B4F006C4058 /* MovieTime.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MovieTime.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		48AA00012B00000100AA0001 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		483DD715248B9B4F006C4058 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		483DD71E248B9B50006C4058 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		483DD721248B9B50006C4058 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -217,6 +219,7 @@
 				483DD720248B9B50006C4058 /* LaunchScreen.storyboard */,
 				48881233249F9BD50081AF79 /* main.swift */,
 				483DD715248B9B4F006C4058 /* AppDelegate.swift */,
+				48AA00012B00000100AA0001 /* SceneDelegate.swift */,
 			);
 			path = Main;
 			sourceTree = "<group>";
@@ -373,6 +376,7 @@
 				48FA63DA248BEC800075871C /* MovieListModel.swift in Sources */,
 				48FA63DD248C08290075871C /* MovieNetworkService.swift in Sources */,
 				483DD716248B9B4F006C4058 /* AppDelegate.swift in Sources */,
+				48AA00022B00000100AA0001 /* SceneDelegate.swift in Sources */,
 				48FA63E3248D2BE60075871C /* MovieListRouter.swift in Sources */,
 				4842CA8624972B4A009AA070 /* Errors.swift in Sources */,
 				A569B5822B3F32F100F184D1 /* TimerProtocol.swift in Sources */,
